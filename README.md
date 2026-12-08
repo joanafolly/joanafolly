@@ -22,6 +22,7 @@ I'm moving into data and AI after several years working with business data: mark
 ## 🎓 Certifications
 - **SAP Certified** — Database Administration, SAP HANA
 - **IBM Product Manager** certificate
+- **IBM AI Product Manager** certificate
 
 ## 🌍 Languages
 Portuguese (native) · English (bilingual) · French (B2)
